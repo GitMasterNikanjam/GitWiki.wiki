@@ -6,3 +6,4 @@ Welcome to the GitWiki wiki!
 - [clone command](https://github.com/GitMasterNikanjam/GitWiki/wiki/clone-command)  
 - [curl command](https://github.com/GitMasterNikanjam/GitWiki/wiki/curl-command)   
 - [tag command](https://github.com/GitMasterNikanjam/GitWiki/wiki/tag-command)    
+- [submodule](https://github.com/GitMasterNikanjam/GitWiki/wiki/submodule)    
