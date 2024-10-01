@@ -2,8 +2,9 @@ Welcome to the GitWiki wiki!
 
 # List of content:
 
-- [branch command](https://github.com/GitMasterNikanjam/GitWiki/wiki/branch-command)     
-- [clone command](https://github.com/GitMasterNikanjam/GitWiki/wiki/clone-command)  
-- [curl command](https://github.com/GitMasterNikanjam/GitWiki/wiki/curl-command)   
-- [tag command](https://github.com/GitMasterNikanjam/GitWiki/wiki/tag-command)    
-- [submodule](https://github.com/GitMasterNikanjam/GitWiki/wiki/submodule)    
+- [branch](https://github.com/GitMasterNikanjam/GitWiki/wiki/branch-command)     
+- [clone](https://github.com/GitMasterNikanjam/GitWiki/wiki/clone-command)  
+- [curl](https://github.com/GitMasterNikanjam/GitWiki/wiki/curl-command)   
+- [tag](https://github.com/GitMasterNikanjam/GitWiki/wiki/tag-command)    
+- [submodule](https://github.com/GitMasterNikanjam/GitWiki/wiki/submodule)   
+- [remote](https://github.com/GitMasterNikanjam/GitWiki/wiki/remote) 
