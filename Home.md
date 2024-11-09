@@ -8,4 +8,5 @@ Welcome to the GitWiki wiki!
 - [tag](https://github.com/GitMasterNikanjam/GitWiki/wiki/tag-command)    
 - [submodule](https://github.com/GitMasterNikanjam/GitWiki/wiki/submodule)   
 - [remote](https://github.com/GitMasterNikanjam/GitWiki/wiki/remote)   
-- [Rename a directory in a Git repository](https://github.com/GitMasterNikanjam/GitWiki/wiki/Rename-a-directory-in-a-Git-repository)
+- [Rename a directory in a Git repository](https://github.com/GitMasterNikanjam/GitWiki/wiki/Rename-a-directory-in-a-Git-repository)   
+- [Merge Handle](https://github.com/GitMasterNikanjam/GitWiki/wiki/Merge-Handle)   
