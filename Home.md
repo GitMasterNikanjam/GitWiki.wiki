@@ -7,4 +7,5 @@ Welcome to the GitWiki wiki!
 - [curl](https://github.com/GitMasterNikanjam/GitWiki/wiki/curl-command)   
 - [tag](https://github.com/GitMasterNikanjam/GitWiki/wiki/tag-command)    
 - [submodule](https://github.com/GitMasterNikanjam/GitWiki/wiki/submodule)   
-- [remote](https://github.com/GitMasterNikanjam/GitWiki/wiki/remote) 
+- [remote](https://github.com/GitMasterNikanjam/GitWiki/wiki/remote)   
+- [Rename a directory in a Git repository](https://github.com/GitMasterNikanjam/GitWiki/wiki/Rename-a-directory-in-a-Git-repository)
