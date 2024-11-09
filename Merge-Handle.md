@@ -58,3 +58,82 @@ Alternatively, you can specify the pull strategy for a single pull command by ap
   ``` 
 
 Choose the strategy that fits your workflow best.
+
+------------------------------------------------------------------------
+
+If there is a conflict during a `git pull`, it typically means that changes in the remote branch conflict with your local changes. Here’s how to resolve it, depending on the pull strategy you're using:
+
+### 1. Handling Conflicts in a Merge (Default Strategy)
+When using the merge strategy (`git pull --no-rebase` or `git pull` with no configuration set), Git will attempt to merge the remote branch into your local branch and might flag conflicts. To resolve these:
+
+1. **Identify Conflicted Files**:
+   - Git will list the files with conflicts. You can also use:
+     ```bash
+     git status
+     ```
+   - This will show files marked as "both modified."
+
+2. **Open and Resolve Conflicts**:
+   - Open each conflicted file in your editor, look for conflict markers (`<<<<<<<`, `=======`, and `>>>>>>>`), and decide which parts to keep.
+   - After editing, save the file to reflect the resolved version.
+
+3. **Stage the Resolved Files**:
+   ```bash
+   git add <file>
+   ```
+
+4. **Commit the Merge**:
+   ```bash
+   git commit
+   ```
+
+5. **Continue with Push or Further Pulls** as needed:
+   ```bash
+   git push origin branch-name
+   ```
+
+### 2. Handling Conflicts in a Rebase
+If you’re using rebase (`git pull --rebase` or `git config pull.rebase true`), conflicts might arise as Git tries to apply your changes on top of the remote changes. To handle conflicts in this case:
+
+1. **Identify Conflicted Files**:
+   - Conflicted files will be marked similarly. Run:
+     ```bash
+     git status
+     ```
+
+2. **Resolve Conflicts**:
+   - Open each file with conflicts, edit as needed, and remove conflict markers just as with a merge.
+
+3. **Mark the Conflict as Resolved**:
+   ```bash
+   git add <file>
+   ```
+
+4. **Continue the Rebase**:
+   ```bash
+   git rebase --continue
+   ```
+   - Repeat this for any remaining conflicts. If there are no more, the rebase will complete.
+
+5. **Push the Rebases Changes**:
+   ```bash
+   git push origin branch-name
+   ```
+
+### 3. Aborting a Conflict Resolution
+If you want to cancel the pull:
+
+- **During a Merge**:
+  ```bash
+  git merge --abort
+  ```
+
+- **During a Rebase**:
+  ```bash
+  git rebase --abort
+  ```
+
+This will reset your branch to the state it was in before the pull attempt. Then you can decide if you want to try a different approach.
+
+--------------------------------------------
+
