@@ -137,3 +137,69 @@ This will reset your branch to the state it was in before the pull attempt. Then
 
 --------------------------------------------
 
+If you’re working in a detached HEAD state in Git and want to merge the changes into the `master` branch, follow these steps:
+
+### 1. **Check your current state**
+   - Make sure you are in a detached HEAD state. You can check this with:
+     ```bash
+     git status
+     ```
+   - If it says something like `HEAD detached at <commit_hash>`, you are in a detached HEAD state.
+
+### 2. **Create a branch for your detached state (optional but recommended)**
+   - To avoid losing your work in the detached state, create a branch from the current commit:
+     ```bash
+     git checkout -b detached-work
+     ```
+
+### 3. **Switch to the `master` branch**
+   - Switch to the `master` branch:
+     ```bash
+     git checkout master
+     ```
+
+### 4. **Merge your detached work into `master`**
+   - Merge the changes from your detached work (or the branch you created) into the `master` branch:
+     ```bash
+     git merge detached-work
+     ```
+   - If you didn’t create a branch in Step 2, you can merge directly using the commit hash:
+     ```bash
+     git merge <commit_hash>
+     ```
+
+### 5. **Resolve any conflicts (if applicable)**
+   - If there are conflicts during the merge, Git will notify you. Edit the conflicted files, resolve the conflicts, and mark them as resolved:
+     ```bash
+     git add <conflicted_file>
+     ```
+   - After resolving all conflicts, complete the merge:
+     ```bash
+     git commit
+     ```
+
+### 6. **Delete the temporary branch (if created)**
+   - If you created a temporary branch in Step 2 and no longer need it, you can delete it:
+     ```bash
+     git branch -d detached-work
+     ```
+
+### Example Workflow
+```bash
+# Check out a detached commit
+git checkout <commit_hash>
+
+# Save the detached state into a new branch
+git checkout -b detached-work
+
+# Switch to the master branch
+git checkout master
+
+# Merge the detached work into master
+git merge detached-work
+
+# Optionally delete the temporary branch
+git branch -d detached-work
+```
+
+After completing these steps, your detached HEAD changes will be merged into `master`. Let me know if you run into any issues!
