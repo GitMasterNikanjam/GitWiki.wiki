@@ -10,4 +10,4 @@ Welcome to the GitWiki wiki!
 - [remote](https://github.com/GitMasterNikanjam/GitWiki/wiki/remote)   
 - [Rename a directory in a Git repository](https://github.com/GitMasterNikanjam/GitWiki/wiki/Rename-a-directory-in-a-Git-repository)   
 - [Merge Handle](https://github.com/GitMasterNikanjam/GitWiki/wiki/Merge-Handle)   
-- [Git credentials in Ubuntu to avoid entering your G](https://github.com/GitMasterNikanjam/GitWiki/wiki/Git-credentials-in-Ubuntu-to-avoid-entering-your-GitHub-username-and-password)    
+- [Git credentials in Ubuntu to avoid entering your GitHub username and password](https://github.com/GitMasterNikanjam/GitWiki/wiki/Git-credentials-in-Ubuntu-to-avoid-entering-your-GitHub-username-and-password)    
