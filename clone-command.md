@@ -205,3 +205,67 @@ git submodule update --init --recursive
 | `git submodule status`                     | Shows the status of submodules and their respective commits.                |
 
 Let me know if you need help with any specific submodule use cases!  
+
+--------------------------------------
+
+<hr>
+<h1>Git Clone with HTTPS and Submodules (One-Time Authentication)</h1>
+<p>This guide explains how to clone a GitHub repository <strong>with submodules</strong>, using <strong>HTTPS</strong> and <strong>Personal Access Token (PAT)</strong> so that Git asks for your username and token <strong>only once</strong>.</p>
+<hr>
+<h2>✅ Step 1: Generate a GitHub Personal Access Token (PAT)</h2>
+<ol>
+<li>
+<p>Go to <a href="https://github.com/settings/tokens">https://github.com/settings/tokens</a></p>
+</li>
+<li>
+<p>Click <strong>"Generate new token (classic)"</strong></p>
+</li>
+<li>
+<p>Select the <code inline="">repo</code> scope ✅</p>
+</li>
+<li>
+<p>Set an expiration date (e.g., 30 days)</p>
+</li>
+<li>
+<p>Click <strong>Generate token</strong> and <strong>copy it</strong> immediately</p>
+</li>
+</ol>
+<hr>
+<h2>✅ Step 2: Configure Git to Store Credentials</h2>
+<p>Run the following command:</p>
+<p><code inline="">git config --global credential.helper store</code></p>
+<p>Git will now save your credentials (username and token) in:</p>
+<p><code inline="">~/.git-credentials</code></p>
+<hr>
+<h2>✅ Step 3: Clone Repository with Submodules</h2>
+<p>Clone your repo with this command:</p>
+<p><code inline="">git clone --recurse-submodules https://github.com/your-username/your-repo.git</code></p>
+<p>Then:</p>
+<p><code inline="">cd your-repo</code></p>
+<p>Git will prompt for:</p>
+<ul>
+<li>
+<p><strong>Username:</strong> Your GitHub username</p>
+</li>
+<li>
+<p><strong>Password:</strong> Paste the <strong>Personal Access Token</strong></p>
+</li>
+</ul>
+<p>Your credentials will be stored and reused for all submodules.</p>
+<hr>
+<h2>✅ Summary</h2>
+
+Action | Command/Result
+-- | --
+Save credentials | git config --global credential.helper store
+Clone with submodules | git clone --recurse-submodules <repo>
+Use Personal Access Token | Paste token as password during HTTPS authentication
+
+
+<hr>
+<h2>🔁 Optional: Clear Saved Credentials</h2>
+<p>If you want to remove the saved token later:</p>
+<pre><code>git config --global --unset credential.helper
+rm ~/.git-credentials
+</code></pre>
+<hr>
