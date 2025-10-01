@@ -1,9 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Got it ✅<br>
-I’ll add a <strong>Table of Contents</strong> (with clickable links) at the beginning of the file and a <strong>Quick Reference Table</strong> at the end for fast lookup.</p>
-<p>Here’s the improved <code inline="">.md</code> file:</p>
-<pre><code class="language-markdown"># Git Submodules: Complete Guide
+# Git Submodules: Complete Guide
 
 Git submodules are a powerful feature that allow you to include and manage external repositories within your own repository. This is particularly useful for projects that depend on libraries or other components that are themselves version-controlled.
 
@@ -40,7 +35,7 @@ Git submodules are a powerful feature that allow you to include and manage exter
 ## 🛠 Common Commands
 
 ### Add a Submodule
-```bash
+
 git submodule add &lt;repository-url&gt; &lt;path&gt;
 </code></pre>
 <h3>Initialize Submodules (after clone)</h3>
@@ -219,10 +214,3 @@ Remove all submodules (full) | git submodule deinit -f --all && rm -rf .git/modu
 
 <hr>
 <p>🚀 With this guide, you now have both <strong>detailed explanations</strong> and a <strong>quick reference</strong> for working with Git submodules.</p>
-<pre><code>
----
-
-Would you like me to also add a **diagram/flow chart** (ASCII or Mermaid) that shows the lifecycle of a submodule (add → init → update → sync → remove)? It could make this guide even more visual.
-</code></pre></body></html><!--EndFragment-->
-</body>
-</html>
